@@ -1,0 +1,19 @@
+{
+  "name": "井字棋联机",
+  "short_name": "井字棋",
+  "description": "支持微信登录和联机对战的井字棋应用",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f8ff",
+  "theme_color": "#1565c0",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

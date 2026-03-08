@@ -1,0 +1,147 @@
+[
+  {
+    "id": "6084cd7106084214a8094e20276bb6f1",
+    "roomId": "840CD4",
+    "status": "won",
+    "winner": "X",
+    "board": [
+      "X",
+      "X",
+      "X",
+      "O",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "players": {
+      "X": {
+        "id": "5f310f48",
+        "nickname": "A"
+      },
+      "O": {
+        "id": "805aa683",
+        "nickname": "B"
+      }
+    },
+    "round": 1,
+    "finishedAt": 1772811944781
+  },
+  {
+    "id": "d6c97b8c37634291a3071e0d98d6d2ec",
+    "roomId": "781BA0",
+    "status": "won",
+    "winner": "X",
+    "board": [
+      "X",
+      "X",
+      "X",
+      "O",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "players": {
+      "X": {
+        "id": "ff3b57f7",
+        "nickname": "A"
+      },
+      "O": {
+        "id": "a7142918",
+        "nickname": "B"
+      }
+    },
+    "round": 1,
+    "finishedAt": 1772811955050
+  },
+  {
+    "id": "c2c27974ef68488b844dc78e2706dab5",
+    "roomId": "9E9873",
+    "status": "won",
+    "winner": "X",
+    "board": [
+      "X",
+      "X",
+      "X",
+      "O",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "players": {
+      "X": {
+        "id": "caad7214",
+        "nickname": "A"
+      },
+      "O": {
+        "id": "67bd2858",
+        "nickname": "B"
+      }
+    },
+    "round": 1,
+    "finishedAt": 1772811996362
+  },
+  {
+    "id": "6f64f57dbae841768ccc5301ea6b7ee9",
+    "roomId": "A4C16A",
+    "status": "won",
+    "winner": "X",
+    "board": [
+      "X",
+      "X",
+      "X",
+      "O",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "players": {
+      "X": {
+        "id": "24f9aff8",
+        "nickname": "A"
+      },
+      "O": {
+        "id": "43c93fa6",
+        "nickname": "B"
+      }
+    },
+    "round": 1,
+    "finishedAt": 1772812004546
+  },
+  {
+    "id": "e1e9e7f66e6b41e184b2e74c7ebe2eac",
+    "roomId": "30848A",
+    "status": "won",
+    "winner": "X",
+    "board": [
+      "X",
+      "X",
+      "X",
+      "O",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "players": {
+      "X": {
+        "id": "00cde1a4",
+        "nickname": "A"
+      },
+      "O": {
+        "id": "7533ce09",
+        "nickname": "B"
+      }
+    },
+    "round": 1,
+    "finishedAt": 1772812014068
+  }
+]

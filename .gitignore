@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.env
+.env.local
+infra/certbot/conf/
+node_modules/
+tools/node/current/
+tools/node/cache/

@@ -1,0 +1,18 @@
+{
+  "name": "tictactoe-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TicTacToe app with Node.js backend",
+  "dependencies": {
+    "pg": "^8.13.3"
+  },
+  "scripts": {
+    "dev": "node apps/server-node/server.js",
+    "dev:node": "node apps/server-node/server.js",
+    "dev:python": "python apps/server/server.py",
+    "test:node": "python scripts/selftest_node_backend.py",
+    "test:framework": "python scripts/selftest_framework.py",
+    "check:node": "node -v",
+    "check:npm": "npm -v"
+  }
+}

@@ -1,0 +1,11 @@
+FROM node:24-alpine
+
+WORKDIR /app
+
+COPY package.json /app/package.json
+COPY apps /app/apps
+COPY .env.example /app/.env.example
+
+EXPOSE 8000
+
+CMD ["node", "apps/server-node/server.js"]

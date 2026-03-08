@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>井字棋 MVP</title>
+  <meta name="theme-color" content="#1565c0">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="panel">
+      <h1>井字棋 MVP</h1>
+      <p>最小全栈版本：本地服务 + 图形界面 + 在线房间</p>
+      <div class="row">
+        <button id="installAppBtn" class="secondary" hidden>安装应用</button>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>1. 登录（微信）</h2>
+      <div class="row">
+        <button id="wechatLoginBtn">微信登录</button>
+      </div>
+      <div class="row">
+        <input id="nicknameInput" type="text" placeholder="开发模式昵称（可选）">
+        <button id="mockLoginBtn" class="secondary">Mock 登录（仅开发）</button>
+      </div>
+      <p id="loginStatus">未登录</p>
+    </section>
+
+    <section class="panel">
+      <h2>2. 房间</h2>
+      <div class="row">
+        <button id="createRoomBtn">创建房间</button>
+        <button id="quickMatchBtn">快速匹配</button>
+      </div>
+      <div class="row">
+        <input id="joinRoomInput" type="text" placeholder="输入房间号">
+        <button id="joinRoomBtn">加入房间</button>
+        <button id="watchRoomBtn" class="secondary">观战房间</button>
+      </div>
+      <div class="row">
+        <button id="leaveRoomBtn" class="secondary">离开房间</button>
+        <button id="rematchBtn" class="secondary">再来一局</button>
+      </div>
+      <p id="roomStatus">未进入房间</p>
+      <p id="realtimeStatus">实时通道: 未连接</p>
+    </section>
+
+    <section class="panel">
+      <h2>3. 对局</h2>
+      <div id="board" class="board" aria-label="井字棋棋盘"></div>
+      <p id="gameStatus">等待开始</p>
+    </section>
+
+    <section class="panel">
+      <h2>4. 我的战绩</h2>
+      <div class="row">
+        <button id="refreshRecordsBtn" class="secondary">刷新战绩</button>
+      </div>
+      <ul id="recordsList" class="records-list"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>5. 排行榜</h2>
+      <div class="row">
+        <button id="refreshLeaderboardBtn" class="secondary">刷新排行榜</button>
+      </div>
+      <p id="profileStatus">未登录</p>
+      <ul id="leaderboardList" class="records-list"></ul>
+    </section>
+  </main>
+
+  <script src="/app-v2.js"></script>
+</body>
+</html>
